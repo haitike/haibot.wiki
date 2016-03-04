@@ -13,7 +13,7 @@
 | TOTAL          | db[COL].find(query).count()                                          | int   |
 | IF EXISTS ONE  | db[COL].find(query).limit(1).count()                                 | bool  | 
 
-Example: db[COL].find({"a":1},{"a":True, "b":True})
+* Example: db[COL].find({"a":1},{"a":True, "b":True})
 
 
 | ACTION         | insert one, insert many                                     |RESULT           |
@@ -39,7 +39,7 @@ Example: db[COL].find({"a":1},{"a":True, "b":True})
 | UPDATE ONE+PULL    | db[COL].update_one(query,{"$pull": update_dict})             | UpdateResult    |
 | UPDATE ONE+ADDTOSET| db[COL].update_one(query,{"$addToSet": update_dict})         | UpdateResult    |
 
-Example: db[COL].replace_one({"a":1},{"c":3}, upsert=True)
+* Example: db[COL].replace_one({"a":1},{"c":3}, upsert=True)
 
 
 | ACTION         | create_index                                                          |RESULT|
