@@ -1,6 +1,6 @@
-find, find_one
 
-| ACTION         | COMMAND                                                              | RESULT|
+
+| ACTION         | find, find_one                                                       | RESULT|
 | ---------------|:---------------------------------------------------------------------| -----:|
 | ALL            | db[COL].find()                                                       | cursor|
 | WITH QUERY     | db[COL].find(query, projection)                                      | cursor|
@@ -12,9 +12,7 @@ find, find_one
 | TOTAL          | db[COL].find(query).count()                                          | int   |
 | IF EXISTS ONE  | db[COL].find(query).limit(1).count()                                 | bool  |   
 
-create_index
-
-| ACTION         | COMMAND                                                               |RESULT|
+| ACTION         | create_index                                                          |RESULT|
 | ---------------|:----------------------------------------------------------------------| ----:|
 | SINGLE ASC     | db[COL].create_index("my_key")                                        |      |
 | SINGLE DESC    | db[COL].create_index([("my_key", -1)])                                |      |
