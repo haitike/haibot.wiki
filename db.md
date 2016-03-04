@@ -1,5 +1,3 @@
-
-
 -----> FIND (CURSOR)  /  FIND_ONE (DICT)
 
 * [cur] ALL:            db[COL].find()
