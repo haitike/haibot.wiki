@@ -1,0 +1,4 @@
+Welcome to the haibot wiki!
+
+Useful links:
+[[db]]
