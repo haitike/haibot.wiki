@@ -1,6 +1,6 @@
 -----> FIND (CURSOR)  /  FIND_ONE (DICT)
 
-* [cur] ALL:<pre>       </pre>db[COL].find()
+* [cur] ALL:            db[COL].find()
 * [cur] WITH QUERY:     db[COL].find(query, projection)
 * [cur] NATURAL ORDER:  db[COL].find(query, projection).sort("$natural", ASCENDING)
 * [cur] KEY ORDER:      db[COL].find(query, projection).sort("my_key", ASCENDING)
