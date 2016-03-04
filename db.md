@@ -12,8 +12,14 @@
 | TOTAL          | db[COL].find(query).count()                                          | int   |
 | IF EXISTS ONE  | db[COL].find(query).limit(1).count()                                 | bool  |   
 
+
+| ACTION         | insert                                                      |RESULT           |
+| ---------------|:------------------------------------------------------------| ---------------:|
+| BASE INSERT    | db[COL].insert_one(dictionary)                              | InsertOneResult | 
+| MULTI INSERT   | db[COL].insert_many(dictionaries)                           | InsertManyResult| 
+
 | ACTION         | create_index                                                          |RESULT|
 | ---------------|:----------------------------------------------------------------------| ----:|
 | SINGLE ASC     | db[COL].create_index("my_key")                                        |      |
 | SINGLE DESC    | db[COL].create_index([("my_key", -1)])                                |      |
-| DOUBLE MIX     | db[COL].create_index([("my_key1", -1),("my_key2", 1)])                |      |                 |       |
+| DOUBLE MIX     | db[COL].create_index([("my_key1", -1),("my_key2", 1)])                |      |
