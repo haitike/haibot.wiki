@@ -1,7 +1,7 @@
 FIND / FIND_ONE
 
 | ACTION         | COMMAND                                                              | RESULT|
-| ---------------|:--------------------------------------------------------------------:| -----:|
+| ---------------|:---------------------------------------------------------------------| -----:|
 | ALL            | db[COL].find()                                                       | cursor|
 | WITH QUERY     | db[COL].find(query, projection)                                      | cursor|
 | NATURAL ORDER  | db[COL].find(query, projection).sort("$natural", ASCENDING)          | cursor|
