@@ -9,5 +9,5 @@ FIND / FIND_ONE
 | LAST 5         | db[COL].find(query, projection).sort("$natural", DESCENDING).limit(5)| cursor|
 | ONE WITH QUERY | db[COL].find_one(query, projection)                                  | dict  |
 | LAST ONE       | db[COL].find_one(query, projection).sort("$natural", DESCENDING)     | dict  |
-| TOTAL          | db[COL].find(query).limit(1).count()                                 | bool  |
-| IF EXISTS      | if db[COL].find(query).limit(1).count() > 0: ...                     | int   |   
+| TOTAL          | db[COL].find(query).count()                                          | int   |
+| IF EXISTS ONE  | db[COL].find(query).limit(1).count()                                 | bool  |   
