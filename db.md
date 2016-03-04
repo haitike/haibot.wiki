@@ -13,9 +13,9 @@
 | IF EXISTS ONE  | db[COL].find(query).limit(1).count()                                 | bool  |   
 
 
-| ACTION         | insert                                                      |RESULT           |
+| ACTION         | insert one, insert many                                     |RESULT           |
 | ---------------|:------------------------------------------------------------| ---------------:|
-| BASE INSERT    | db[COL].insert_one(dictionary)                              | InsertOneResult | 
+| ONE  INSERT    | db[COL].insert_one(dictionary)                              | InsertOneResult | 
 | MULTI INSERT   | db[COL].insert_many(dictionaries)                           | InsertManyResult| 
 
 | ACTION         | create_index                                                          |RESULT|
