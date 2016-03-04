@@ -1,4 +1,4 @@
-FIND / FIND_ONE
+find, find_one
 
 | ACTION         | COMMAND                                                              | RESULT|
 | ---------------|:---------------------------------------------------------------------| -----:|
@@ -11,3 +11,11 @@ FIND / FIND_ONE
 | LAST ONE       | db[COL].find_one(query, projection).sort("$natural", DESCENDING)     | dict  |
 | TOTAL          | db[COL].find(query).count()                                          | int   |
 | IF EXISTS ONE  | db[COL].find(query).limit(1).count()                                 | bool  |   
+
+create_index
+
+| ACTION         | COMMAND                                                               |RESULT|
+| ---------------|:----------------------------------------------------------------------| ----:|
+| SINGLE ASC     | db[COL].create_index("my_key")                                        |      |
+| SINGLE DESC    | db[COL].create_index([("my_key", DESCENDING)])                        |      |
+| DOUBLE MIX     | db[COL].create_index([("my_key1", DESCENDING),("my_key2", ASCENDING)])|      |                 |       |
