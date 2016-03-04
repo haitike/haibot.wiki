@@ -1,5 +1,3 @@
-
-
 | ACTION         | find, find_one                                                       | RESULT|
 | ---------------|:---------------------------------------------------------------------| -----:|
 | ALL            | db[COL].find()                                                       | cursor|
@@ -12,11 +10,21 @@
 | TOTAL          | db[COL].find(query).count()                                          | int   |
 | IF EXISTS ONE  | db[COL].find(query).limit(1).count()                                 | bool  |   
 
+*Use find_one_and_delete(), find_one_and_replace(), find_one_and_update() returns the found document (like find) and then modifies it (use new=True for returning the modified instead of the original). 
 
 | ACTION         | insert one, insert many                                     |RESULT           |
 | ---------------|:------------------------------------------------------------| ---------------:|
 | ONE  INSERT    | db[COL].insert_one(dictionary)                              | InsertOneResult | 
 | MULTI INSERT   | db[COL].insert_many(dictionaries)                           | InsertManyResult| 
+
+
+| ACTION         | delete one, delete many                                     |RESULT           |
+| ---------------|:------------------------------------------------------------| ---------------:|
+| ONE  DELETE    | db[COL].delete_one(query)                                   | DeleteResult    | 
+| MULTI DELETE   | db[COL].delete_many(query)                                  | DeleteResult    | 
+
+
+
 
 | ACTION         | create_index                                                          |RESULT|
 | ---------------|:----------------------------------------------------------------------| ----:|
