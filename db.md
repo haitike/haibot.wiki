@@ -41,9 +41,17 @@
 
 * Example: db[COL].replace_one({"a":1},{"c":3}, upsert=True)
 
-
 | ACTION         | create_index                                                          |RESULT|
 | ---------------|:----------------------------------------------------------------------| ----:|
 | SINGLE ASC     | db[COL].create_index("my_key")                                        | None |
 | SINGLE DESC    | db[COL].create_index([("my_key", -1)])                                | None |
 | DOUBLE MIX     | db[COL].create_index([("my_key1", -1),("my_key2", 1)])                | None |
+
+| ACTION         | others                                                                |
+| ---------------|:----------------------------------------------------------------------|
+| executionStats | db[COL_ENTRIES].find().explain()["executionStats"]                    |
+| force index    | db[COL_ENTRIES].find().hint("index name")                             |
+| force index    | db[COL_ENTRIES].find().hint([("my_key", -1)])                         |
+| force index    | db[COL_ENTRIES].find().hint([("my_key1", -1),("my_key2", 1)])         |
+
+* Look what key is used in execution:  db[COL_ENTRIES].find().explain()["executionStats"]["executionStages"]["inputStage"]["indexName"]
